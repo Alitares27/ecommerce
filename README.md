@@ -23,7 +23,6 @@ This project uses **MongoDB Atlas** as the cloud database service. MongoDB Atlas
   - `image`: String – URL to the product image
   - `price`: Number – Product price
   - `description`: String – Product description
-  - `category`: String – Product category
 
 The backend connects to MongoDB Atlas using the official `mongoose` library and retrieves all products through a simple API endpoint (`/api/products`).
 
