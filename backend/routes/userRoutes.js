@@ -9,6 +9,6 @@ router.post("/login", loginUser);
 router
   .route("/profile")
   .get(protect, getUserProfile)
-  .put(protect, registerUser); // si ya agregaste la función updateUser la reemplazás aquí
+  .put(protect, registerUser);
 
 export default router;
