@@ -6,8 +6,6 @@ The software allows users to view a list of products retrieved dynamically from 
 
 The purpose of this software is to deepen my understanding of full-stack development — focusing on connecting a modern frontend with a cloud-hosted NoSQL database through a REST API.  
 
-[Software Demo Video]()
-
 ---
 
 # Cloud Database
@@ -23,7 +21,6 @@ This project uses **MongoDB Atlas** as the cloud database service. MongoDB Atlas
   - `image`: String – URL to the product image
   - `price`: Number – Product price
   - `description`: String – Product description
-  - `category`: String – Product category
 
 The backend connects to MongoDB Atlas using the official `mongoose` library and retrieves all products through a simple API endpoint (`/api/products`).
 
