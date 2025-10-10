@@ -6,8 +6,6 @@ The software allows users to view a list of products retrieved dynamically from 
 
 The purpose of this software is to deepen my understanding of full-stack development — focusing on connecting a modern frontend with a cloud-hosted NoSQL database through a REST API.  
 
-[Software Demo Video]()
-
 ---
 
 # Cloud Database
