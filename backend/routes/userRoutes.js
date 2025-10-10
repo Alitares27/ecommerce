@@ -6,6 +6,9 @@ const router = express.Router();
 
 router.post("/register", registerUser);
 router.post("/login", loginUser);
-router.get("/profile", protect, getUserProfile);
+router
+  .route("/profile")
+  .get(protect, getUserProfile)
+  .put(protect, registerUser); // si ya agregaste la función updateUser la reemplazás aquí
 
 export default router;
